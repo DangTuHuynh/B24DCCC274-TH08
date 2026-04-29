@@ -1,0 +1,124 @@
+@import '~antd/es/style/themes/default.less';
+@import '../../styles/_variable.less';
+
+.blog-page {
+  .blog-card-search {
+    margin-bottom: 24px;
+  }
+
+  .blog-tags-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .blog-tag-pill {
+    cursor: pointer;
+  }
+
+  .blog-card-item {
+    transition: transform 0.2s ease;
+    &:hover {
+      transform: translateY(-4px);
+    }
+  }
+
+  .blog-card-cover {
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .blog-card-meta {
+    min-height: 170px;
+    h3 {
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+    p {
+      margin-bottom: 0;
+      color: @text-color-secondary;
+    }
+  }
+
+  .blog-card-footer {
+    display: flex;
+    justify-content: space-between;
+    color: @text-color-secondary;
+    margin-top: 16px;
+    font-size: 14px;
+  }
+
+  .blog-card-tags {
+    margin-top: 16px;
+  }
+
+  .blog-pagination {
+    margin-top: 24px;
+    text-align: center;
+  }
+
+  .blog-detail-page {
+    .blog-detail-header {
+      margin-bottom: 24px;
+      .blog-detail-cover,
+      img {
+        width: 100%;
+        display: block;
+        max-height: 420px;
+        object-fit: cover;
+      }
+    }
+
+    .blog-detail-content {
+      line-height: 1.8;
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+      .markdown {
+        h1,
+        h2,
+        h3,
+        h4 {
+          margin-top: 24px;
+          margin-bottom: 16px;
+        }
+        p {
+          margin-bottom: 16px;
+        }
+      }
+    }
+
+    .blog-detail-bottom {
+      margin-top: 24px;
+    }
+
+    .blog-related-card {
+      margin-top: 24px;
+    }
+
+    .blog-related-cover {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      margin-bottom: 12px;
+      border-radius: 4px;
+    }
+  }
+
+  .blog-admin-table {
+    margin-bottom: 24px;
+  }
+
+  .blog-about-card {
+    .ant-row {
+      align-items: center;
+    }
+
+    .blog-about-avatar {
+      text-align: center;
+    }
+  }
+}

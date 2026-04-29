@@ -25,6 +25,32 @@
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/blog',
+		name: 'Blog',
+		icon: 'ReadOutlined',
+		component: './Blog',
+		exact: true,
+	},
+	{
+		path: '/blog/admin',
+		name: 'Blog Admin',
+		icon: 'EditOutlined',
+		component: './Blog/Admin',
+		exact: true,
+	},
+	{
+		path: '/blog/about',
+		name: 'Giới thiệu',
+		icon: 'UserOutlined',
+		component: './Blog/About',
+		exact: true,
+	},
+	{
+		path: '/blog/:slug',
+		hideInMenu: true,
+		component: './Blog/Detail',
+	},
+	{
 		path: '/gioi-thieu',
 		name: 'About',
 		component: './TienIch/GioiThieu',
